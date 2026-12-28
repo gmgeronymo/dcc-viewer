@@ -46,6 +46,11 @@ python3 -m http.server 8000
 # acesse http://localhost:8000/
 ```
 
+## Publicação
+
+O GitHub Pages está configurado para publicar diretamente a branch `main` (raiz do
+repositório). Basta fazer `git push` para atualizar o site; não há workflow de build.
+
 ## Licença
 
 GPL-3.0, conforme o arquivo `LICENSE`, herdada do DCC Tools.
